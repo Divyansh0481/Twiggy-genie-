@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "AI-powered Indian food ordering platform with a commerce API, authenticated remote MCP server, code-level safety guardrails, live SSE order tracking, and Genie streaming chat agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
